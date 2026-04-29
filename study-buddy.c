@@ -11,7 +11,7 @@ struct User
     int score;
     int sessions;
 };
-
+//testing
 struct Question
 {
     char ques[100];
