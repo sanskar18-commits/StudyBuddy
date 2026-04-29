@@ -1,0 +1,20 @@
+Size of int?|2|4|8|Depends|B
+Array index starts from?|1|0|2|-1|B
+Which symbol ends a statement?|.|;|:|,|B
+Format specifier for int?|%d|%f|%c|%s|A
+Which is a loop?|if|for|switch|printf|B
+Which header for printf?|stdlib.h|stdio.h|string.h|math.h|B
+Which is a character type?|int|float|char|double|C
+Which operator is for address?|*|&|%|#|B
+String ends with?|NULL|\0|EOF|space|B
+Which is decision statement?|for|while|if|do|C
+Which function allocates memory?|malloc|printf|scanf|free|A
+Which function takes input?|scanf|printf|puts|gets|A
+Which keyword defines constant?|const|static|final|define|A
+Which loop runs at least once?|for|while|do-while|none|C
+Comparison operator?|=|==|!=|Both B and C|D
+String length function?|strlen()|strcpy()|strcmp()|size()|A
+Header for string functions?|stdio.h|stdlib.h|string.h|math.h|C
+Which stores decimal values?|int|char|float|void|C
+Pointer stores?|Value|Address|Index|Data type|B
+Dynamic memory free function?|malloc()|calloc()|free()|realloc()|C
